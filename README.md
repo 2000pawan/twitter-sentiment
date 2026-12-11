@@ -58,7 +58,7 @@ Neutral is the hardest class (short, informational tweets overlap with mild opin
 | `GET /` | Small demo web page |
 | `GET /docs` | Interactive Swagger UI (auto-generated) |
 | `GET /health` | Liveness check |
-| `POST /predict` | `{"text": "..."}` or `{"texts": ["...", "..."]}` (max 100 per call, 1000 chars each) |
+| `POST /predict` | `{"text": "..."}` or `{"texts": ["...", "..."]}` (max 200 per call, 1000 chars each) |
 
 ```bash
 curl -X POST localhost:8000/predict -H 'Content-Type: application/json' \
@@ -72,5 +72,3 @@ as a relative score, not a calibrated probability.
 ## Limitations / next steps
 - Trained on airline tweets, so accuracy will drop on other domains. Retrain on `data/` of your own for other topics.
 - Ideas: lemmatization, emoji handling, fine-tuning a transformer (e.g. DistilBERT/RoBERTa) for better neutral-class F1.
-=======
-
