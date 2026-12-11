@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Twitter Sentiment Analysis (Positive / Negative / Neutral)
 
 End-to-end sentiment classifier for tweets: data → preprocessing → TF-IDF → model → evaluation → REST API.
@@ -72,3 +73,7 @@ as a relative score, not a calibrated probability.
 ## Limitations / next steps
 - Trained on airline tweets, so accuracy will drop on other domains. Retrain on `data/` of your own for other topics.
 - Ideas: lemmatization, emoji handling, fine-tuning a transformer (e.g. DistilBERT/RoBERTa) for better neutral-class F1.
+=======
+# twitter-sentiment
+twitter-sentiment
+>>>>>>> 0ae846246a403b81bb68d53e6240e7b35173c95f

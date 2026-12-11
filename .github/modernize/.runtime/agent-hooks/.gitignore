@@ -1,0 +1,10 @@
+@"
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+"@ | Out-File -Encoding ascii .gitignore
+
+git rm -r --cached src/__pycache__
+git add .gitignore
